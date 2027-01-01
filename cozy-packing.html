@@ -16,6 +16,7 @@
             background: #f7f8fa;
             color: #242424;
             line-height: 1.7;
+            overflow-wrap: anywhere;
         }
 
         main {
@@ -43,6 +44,7 @@
 
         nav {
             display: flex;
+            flex-wrap: wrap;
             gap: 12px;
             margin: 24px 0;
         }
@@ -71,8 +73,16 @@
 
         footer {
             text-align: center;
-            color: #777;
+            color: #666;
             margin-top: 40px;
+        }
+
+        li + li {
+            margin-top: 8px;
+        }
+
+        section {
+            scroll-margin-top: 16px;
         }
 
         @media (max-width: 600px) {
@@ -94,307 +104,140 @@
             <h1>Cozy Packing: 3D Puzzle</h1>
             <p>Privacy Policy / Политика конфиденциальности</p>
 
-            <nav>
+            <nav aria-label="Language / Язык">
                 <a href="#en">English</a>
-                <a href="#ru">Русский</a>
+                <a lang="ru" href="#ru">Русский</a>
             </nav>
         </header>
 
         <section id="en" lang="en">
             <h2>Privacy Policy</h2>
+            <p class="date">Last updated on <time datetime="2027-01-01">January 1, 2027</time></p>
+            <p>Pavel Gordienko (GordienkoGames), based in Russia, is responsible for how the Android game
+                <strong>Cozy Packing: 3D Puzzle</strong> handles your information.</p>
 
-            <p class="date">Effective date: December 23, 2026</p>
+            <h3>1. Playing the game</h3>
+            <p>The game is free. It has no ads or in-app purchases and requires no account.
+                Your device can store your progress, sound settings and other preferences so you can resume playing.
+                The game does not request access to your contacts, camera, microphone or precise location.</p>
 
-            <p>
-                This Privacy Policy explains how Pavel Gordienko,
-                operating under the name GordienkoGames,
-                handles information in the Android game
-                Cozy Packing: 3D Puzzle (the "Game").
-                Developer location: Russia.
-            </p>
+            <h3>2. Google Analytics for Firebase</h3>
+            <p>We use Google Analytics for Firebase to understand how people play and improve the game.
+                When analytics is enabled, the Firebase software in the game sends the following information to Google
+                for processing.</p>
+            <ul>
+                <li><strong>Activity.</strong> App launches, session duration, screen views and any gameplay events
+                    recorded by the game help us see which features people use.</li>
+                <li><strong>Device and app information.</strong> Device model, operating system, language and app version
+                    help us compare how people use different versions of the game.</li>
+                <li><strong>Identifiers.</strong> An app instance ID helps distinguish installations and count returning
+                    players. The software can also collect the Android advertising ID when available and permitted
+                    by the device and app settings.</li>
+                <li><strong>Approximate location.</strong> Google estimates a country, region or city from the device’s
+                    IP address. This does not require GPS access.</li>
+            </ul>
+            <p>We use the reports to improve gameplay. We do not sell personal data or use it for targeted advertising.</p>
+            <p>The game is distributed through Google Play. Google also processes information when you use its store.
+                See the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a> and
+                <a href="https://support.google.com/analytics/answer/11582702?hl=en">Google’s explanation of Firebase Analytics data collection</a>.</p>
 
-            <h3>1. Information handled by the Game</h3>
+            <h3>3. Support requests</h3>
+            <p>If you email us, we use your address, message and any details you include to respond to your request.
+                We keep correspondence only as long as needed to resolve the issue or meet legal obligations.</p>
 
-            <p>
-                The Game is free and does not require an account
-                or registration. The Game does not contain advertising,
-                in-app purchases, analytics or user tracking services.
-            </p>
+            <h3>4. Storage and deletion</h3>
+            <p><strong>On your device.</strong> Clearing the game’s storage or uninstalling it removes local data,
+                including saved progress. It does not erase analytics events already sent to Google.</p>
+            <p><strong>In Google Analytics.</strong> The retention settings for this game’s Analytics property determine
+                how long individual user and event records are kept. Google automatically deletes expired records
+                during monthly processing. New activity can extend the retention of a user identifier,
+                depending on the settings. Aggregate reports may remain available longer.
+                See <a href="https://support.google.com/analytics/answer/7667196?hl=en">how Google Analytics retention works</a>.</p>
 
-            <p>
-                Game progress, audio settings and other gameplay
-                preferences may be stored locally on your device.
-                The Game does not transmit this information
-                to the developer or external servers.
-            </p>
+            <h3>5. Security</h3>
+            <p>Firebase Analytics encrypts data in transit using TLS. We take reasonable steps to protect support
+                correspondence. No method of transmission or storage is completely secure.</p>
 
-            <p>
-                The Game does not request access to your contacts,
-                camera, microphone or precise location.
-            </p>
+            <h3>6. Your rights and children’s privacy</h3>
+            <p>Depending on applicable law, you can request access, correction, deletion or a restriction on processing
+                by emailing us. You may also file a complaint with a data protection authority. Because the game
+                has no accounts, an email address alone may not let us locate your analytics records.</p>
+            <p>Parents and guardians who believe that a child’s information was collected inappropriately
+                can contact us to request a review or deletion.</p>
 
-            <h3>2. Support inquiries</h3>
-
-            <p>
-                If you contact the developer by email,
-                we may process your email address, message
-                and any information you voluntarily provide
-                for the purpose of responding to your inquiry.
-            </p>
-
-            <h3>3. Purposes of data processing</h3>
-
-            <p>
-                Local game data is used to save progress
-                and provide gameplay features.
-                Support correspondence is used to respond
-                to requests and comply with applicable obligations.
-            </p>
-
-            <p>
-                We do not sell personal data or use it
-                for targeted advertising.
-            </p>
-
-            <h3>4. Third-party services</h3>
-
-            <p>
-                The Game is distributed through Google Play.
-                Google may independently process information
-                under its own privacy policy.
-            </p>
-
-            <p>
-                <a href="https://policies.google.com/privacy">
-                    Google Privacy Policy
-                </a>
-            </p>
-
-            <h3>5. Data retention and deletion</h3>
-
-            <p>
-                Local game data can be deleted by clearing
-                the application's storage or uninstalling the Game.
-            </p>
-
-            <p>
-                Support correspondence is retained only for as long
-                as necessary to resolve inquiries or comply
-                with applicable legal obligations.
-            </p>
-
-            <p>
-                You may request access to, correction or deletion
-                of personal information provided to the developer
-                by contacting the email address below.
-            </p>
-
-            <h3>6. Security</h3>
-
-            <p>
-                We take reasonable measures to protect information
-                received through support inquiries.
-                However, no method of electronic storage
-                or transmission is completely secure.
-            </p>
-
-            <h3>7. Children's privacy and user rights</h3>
-
-            <p>
-                The Game does not knowingly collect personal
-                information from children through gameplay.
-            </p>
-
-            <p>
-                Parents or legal guardians who believe that
-                a child's personal information has been provided
-                inappropriately may contact the developer.
-            </p>
-
-            <p>
-                Depending on applicable law, users may have
-                the right to access, correct, delete or restrict
-                processing of their personal information
-                and lodge a complaint with a competent authority.
-            </p>
-
-            <h3>8. Changes to this Policy</h3>
-
-            <p>
-                This Privacy Policy may be updated when
-                the Game's functionality or data handling
-                practices change. The effective date above
-                identifies the current version.
-            </p>
-
-            <h3>9. Contact</h3>
-
-            <p>
-                Developer: Pavel Gordienko (GordienkoGames)<br>
-                Privacy inquiries:
-                <a href="mailto:gordienkodev@gmail.com">
-                    gordienkodev@gmail.com
-                </a>
-            </p>
+            <h3>7. Changes and contact</h3>
+            <p>We update this page when our data practices change. The date above identifies the current version.</p>
+            <p>Pavel Gordienko (GordienkoGames)<br>
+                <a href="mailto:gordienkodev@gmail.com">gordienkodev@gmail.com</a></p>
         </section>
 
         <hr>
 
         <section id="ru" lang="ru">
             <h2>Политика конфиденциальности</h2>
+            <p class="date">Обновлено <time datetime="2027-01-01">1 января 2027 года</time></p>
+            <p>За обработку данных в игре <strong>Cozy Packing: 3D Puzzle</strong> для Android отвечает
+                разработчик и оператор персональных данных Павел Гордиенко (GordienkoGames), Россия.</p>
 
-            <p class="date">
-                Дата вступления в силу: 23 декабря 2026 года
-            </p>
+            <h3>1. Как работает игра</h3>
+            <p>Игра бесплатна, в ней нет рекламы и встроенных покупок. Создавать аккаунт не нужно.
+                Чтобы вы могли продолжить игру, на устройстве могут сохраняться прогресс, настройки звука
+                и другие параметры. Игра не запрашивает доступ к контактам, камере, микрофону или точному местоположению.</p>
 
-            <p>
-                Настоящая политика описывает порядок обработки
-                информации в игре Cozy Packing: 3D Puzzle
-                для Android (далее — «Игра»).
-                Разработчик и оператор персональных данных —
-                Павел Гордиенко (GordienkoGames).
-                Сведения о разработчике: Россия.
-            </p>
+            <h3>2. Google Аналитика для Firebase</h3>
+            <p>Мы используем Google Аналитику для Firebase, чтобы понять, как игроки пользуются игрой, и улучшать её.
+                Когда аналитика включена, встроенный в игру модуль Firebase отправляет в Google для обработки следующие данные.</p>
+            <ul>
+                <li><strong>Действия в игре.</strong> Сведения о запусках, длительности сеансов, просмотрах экранов
+                    и игровых событиях, которые регистрирует игра, помогают понять, какими функциями пользуются игроки.</li>
+                <li><strong>Сведения об устройстве и приложении.</strong> Модель устройства, операционная система,
+                    язык и версия приложения помогают сравнивать использование разных версий игры.</li>
+                <li><strong>Идентификаторы.</strong> Идентификатор экземпляра приложения помогает отличать
+                    одну установку от другой и подсчитывать число вернувшихся игроков. Модуль также может собирать рекламный
+                    идентификатор Android, если он доступен и это разрешено настройками устройства и игры.</li>
+                <li><strong>Приблизительное местоположение.</strong> Google определяет страну, регион или город
+                    по IP-адресу устройства. Для этого не нужен доступ к GPS.</li>
+            </ul>
+            <p>Мы используем отчёты, чтобы улучшать игровой процесс. Мы не продаём персональные данные
+                и не используем их для таргетированной рекламы.</p>
+            <p>Игра распространяется через Google Play. При использовании магазина Google также обрабатывает данные.
+                Подробнее об этом можно узнать в <a href="https://policies.google.com/privacy?hl=ru">политике конфиденциальности Google</a>
+                и в <a href="https://support.google.com/analytics/answer/11582702?hl=ru">описании сбора данных в Google Аналитике для Firebase</a>.</p>
 
-            <h3>1. Обрабатываемая информация</h3>
+            <h3>3. Обращения в поддержку</h3>
+            <p>Если вы пишете нам по электронной почте, мы используем ваш адрес, текст письма и приложенные материалы,
+                чтобы ответить на обращение. Мы храним переписку только в течение срока, необходимого
+                для решения вопроса или выполнения требований закона.</p>
 
-            <p>
-                Игра бесплатна и не требует создания аккаунта
-                или регистрации. Игра не содержит рекламы,
-                встроенных покупок, сервисов аналитики
-                и отслеживания пользователей.
-            </p>
+            <h3>4. Хранение и удаление данных</h3>
+            <p><strong>На устройстве.</strong> Если очистить хранилище приложения или удалить игру, локальные данные,
+                включая сохранённый прогресс, будут удалены. Сведения о событиях, уже отправленные в Google, при этом сохранятся.</p>
+            <p><strong>В Google Аналитике.</strong> Срок хранения записей об отдельных пользователях и событиях
+                определяют настройки Google Аналитики для этой игры. Во время ежемесячной обработки Google автоматически
+                удаляет записи, срок хранения которых истёк. В зависимости от настроек новые действия могут продлить срок
+                хранения идентификатора пользователя. Сводные отчёты могут оставаться доступными дольше.
+                Подробнее о <a href="https://support.google.com/analytics/answer/7667196?hl=ru">сроках хранения в Google Аналитике</a>.</p>
 
-            <p>
-                Игровой прогресс, настройки звука и другие
-                игровые параметры могут храниться локально
-                на устройстве пользователя.
-                Игра не передаёт эту информацию разработчику
-                или на внешние серверы.
-            </p>
+            <h3>5. Безопасность</h3>
+            <p>Firebase Analytics шифрует данные при передаче по протоколу TLS. Мы принимаем разумные меры для защиты
+                переписки с поддержкой. Ни один способ хранения или передачи данных не гарантирует полной безопасности.</p>
 
-            <p>
-                Игра не запрашивает доступ к контактам,
-                камере, микрофону или точному местоположению.
-            </p>
+            <h3>6. Ваши права и защита данных детей</h3>
+            <p>В зависимости от применимого законодательства вы можете запросить доступ к своим данным, их исправление,
+                удаление или ограничение обработки. Для этого напишите нам по адресу ниже. Вы также можете обратиться
+                с жалобой в надзорный орган. Поскольку в игре нет аккаунтов, одного адреса электронной почты
+                может быть недостаточно, чтобы найти ваши записи в системе аналитики.</p>
+            <p>Если родители или законные представители считают, что данные ребёнка были собраны ненадлежащим образом,
+                они могут обратиться к нам с просьбой о проверке или удалении данных.</p>
 
-            <h3>2. Обращения в поддержку</h3>
-
-            <p>
-                При обращении к разработчику по электронной почте
-                могут обрабатываться адрес электронной почты,
-                содержание сообщения и другие сведения,
-                добровольно предоставленные пользователем,
-                для ответа на обращение.
-            </p>
-
-            <h3>3. Цели обработки данных</h3>
-
-            <p>
-                Локальные игровые данные используются
-                для сохранения прогресса и обеспечения
-                работы игровых функций.
-                Переписка с поддержкой используется
-                для обработки обращений и выполнения
-                применимых требований законодательства.
-            </p>
-
-            <p>
-                Мы не продаём персональные данные
-                и не используем их для таргетированной рекламы.
-            </p>
-
-            <h3>4. Сторонние сервисы</h3>
-
-            <p>
-                Игра распространяется через Google Play.
-                Google может самостоятельно обрабатывать
-                информацию в соответствии со своей
-                политикой конфиденциальности.
-            </p>
-
-            <p>
-                <a href="https://policies.google.com/privacy?hl=ru">
-                    Политика конфиденциальности Google
-                </a>
-            </p>
-
-            <h3>5. Сроки хранения и удаление данных</h3>
-
-            <p>
-                Локальные игровые данные можно удалить,
-                очистив хранилище приложения
-                или удалив Игру с устройства.
-            </p>
-
-            <p>
-                Переписка с поддержкой хранится только
-                в течение срока, необходимого для обработки
-                обращений или выполнения применимых
-                требований законодательства.
-            </p>
-
-            <p>
-                Пользователь может запросить доступ,
-                исправление или удаление персональных данных,
-                предоставленных разработчику, обратившись
-                по указанному ниже адресу электронной почты.
-            </p>
-
-            <h3>6. Безопасность</h3>
-
-            <p>
-                Мы принимаем разумные меры для защиты
-                информации, полученной при обращениях
-                в поддержку. Однако ни один способ хранения
-                или передачи электронных данных
-                не обеспечивает абсолютной безопасности.
-            </p>
-
-            <h3>7. Конфиденциальность детей и права пользователей</h3>
-
-            <p>
-                Игра не осуществляет намеренный сбор
-                персональных данных детей в процессе игры.
-            </p>
-
-            <p>
-                Родители и законные представители,
-                считающие, что персональные данные ребёнка
-                были предоставлены ненадлежащим образом,
-                могут обратиться к разработчику.
-            </p>
-
-            <p>
-                В соответствии с применимым законодательством
-                пользователи могут иметь право на доступ,
-                исправление, удаление и ограничение обработки
-                персональных данных, а также обращение
-                в компетентный надзорный орган.
-            </p>
-
-            <h3>8. Изменение политики</h3>
-
-            <p>
-                Политика может обновляться при изменении
-                функциональности Игры или способов
-                обработки данных. Дата в начале документа
-                обозначает действующую редакцию.
-            </p>
-
-            <h3>9. Контакты</h3>
-
-            <p>
-                Разработчик: Павел Гордиенко (GordienkoGames)<br>
-                Вопросы конфиденциальности:
-                <a href="mailto:gordienkodev@gmail.com">
-                    gordienkodev@gmail.com
-                </a>
-            </p>
+            <h3>7. Изменения и контакты</h3>
+            <p>Мы обновляем эту страницу при изменении порядка обработки данных. Дата в начале раздела указывает на текущую редакцию.</p>
+            <p>Павел Гордиенко (GordienkoGames)<br>
+                <a href="mailto:gordienkodev@gmail.com">gordienkodev@gmail.com</a></p>
         </section>
 
         <footer>
-            &copy; 2026 GordienkoGames<br>
+            &copy; 2026–2027 GordienkoGames<br>
             Cozy Packing: 3D Puzzle
         </footer>
     </main>
